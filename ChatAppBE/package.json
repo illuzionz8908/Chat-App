@@ -4,18 +4,13 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "tsc -b && node ./dist/index.js"
+    "dev": "node ./dist/index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@types/ws": "^8.18.1",
-    "typescript": "^6.0.3",
     "ws": "^8.21.0"
-  },
-  "devDependencies": {
-    "@types/node": "^25.9.2"
   }
 }
